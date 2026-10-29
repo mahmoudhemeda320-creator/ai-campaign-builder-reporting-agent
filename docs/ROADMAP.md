@@ -1,15 +1,15 @@
 # Implementation Roadmap
 
-## Phase 1 — MVP (this starter)
+## Phase 1 — MVP
 - [x] Campaign brief form
 - [x] CSV/XLSX upload
 - [x] Basic data normalization
 - [x] KPI calculations with missing-data handling
 - [x] Data-quality warnings
 - [x] Markdown report and normalized CSV downloads
-- [x] Tests for core KPI calculations
-- [ ] OpenAI-generated campaign plan/report narrative
-- [ ] More robust Meta export column mapping and file-size limits
+- [x] Claude API wrapper and explicit AI actions
+- [ ] Broaden Meta export column mapping and add file-size limits
+- [ ] Add unit tests for Claude prompt construction and error handling
 
 ## Phase 2 — Meta read-only
 - [ ] Confirm Meta app, permissions, business verification/review requirements
