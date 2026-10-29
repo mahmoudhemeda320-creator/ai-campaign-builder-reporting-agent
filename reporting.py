@@ -37,4 +37,4 @@ def build_markdown_report(filename: str, df: pd.DataFrame, kpis: dict, checks: l
         "- Missing source fields are not estimated or fabricated.",
         "",
     ]
-    return "\\n".join(lines)
+    return "\n".join(lines)
